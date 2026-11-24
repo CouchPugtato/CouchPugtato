@@ -64,10 +64,6 @@
   },
   "weekly_activity": [
     {
-      "start": "2026-05-19",
-      "commits": 0
-    },
-    {
       "start": "2026-05-26",
       "commits": 6
     },
@@ -166,6 +162,10 @@
     {
       "start": "2026-11-10",
       "commits": 11
+    },
+    {
+      "start": "2026-11-17",
+      "commits": 0
     }
   ],
   "monthly_repositories": [
