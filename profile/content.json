@@ -9,7 +9,7 @@
   "github_username": "CouchPugtato",
   "stats": [
     {
-      "value": "1,158",
+      "value": "1,161",
       "label": "COMMITS"
     },
     {
@@ -21,15 +21,15 @@
       "label": "PUBLIC REPOSITORIES"
     },
     {
-      "value": "5",
+      "value": "6",
       "label": "REPOSITORY STARS"
     }
   ],
   "linkedin_url": "https://www.linkedin.com/in/dylanaulson/",
   "languages": {
     "Python": 3446018,
-    "JavaScript": 3053184,
-    "C": 2129777,
+    "JavaScript": 3112053,
+    "C": 2187594,
     "Rust": 695129,
     "Go": 318022,
     "Java": 147226,
@@ -38,7 +38,7 @@
     "PowerShell": 24691,
     "Lua": 24018,
     "NSIS": 12496,
-    "CMake": 11044,
+    "CMake": 11722,
     "C++": 9884,
     "TypeScript": 5158,
     "Dockerfile": 334,
@@ -63,10 +63,6 @@
     "TypeScript": 1
   },
   "weekly_activity": [
-    {
-      "start": "2026-06-09",
-      "commits": 22
-    },
     {
       "start": "2026-06-16",
       "commits": 10
@@ -166,6 +162,10 @@
     {
       "start": "2026-12-01",
       "commits": 1
+    },
+    {
+      "start": "2026-12-08",
+      "commits": 8
     }
   ],
   "monthly_repositories": [
@@ -305,14 +305,14 @@
       "partial": true,
       "items": [
         {
+          "name": "CouchPugtato/Project-Porygon",
+          "last_commit": "2026-12-15",
+          "commits": 4
+        },
+        {
           "name": "CouchPugtato/Rep-Count",
           "last_commit": "2026-12-14",
           "commits": 7
-        },
-        {
-          "name": "CouchPugtato/Project-Porygon",
-          "last_commit": "2026-12-01",
-          "commits": 1
         }
       ]
     }
