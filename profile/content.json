@@ -17,7 +17,7 @@
       "label": "FOLLOWERS"
     },
     {
-      "value": "33",
+      "value": "34",
       "label": "PUBLIC REPOSITORIES"
     },
     {
@@ -27,9 +27,9 @@
   ],
   "linkedin_url": "https://www.linkedin.com/in/dylanaulson/",
   "languages": {
-    "JavaScript": 4013122,
+    "JavaScript": 4074643,
     "Python": 3446018,
-    "C": 2294495,
+    "C": 2299485,
     "Rust": 695129,
     "Go": 318022,
     "Java": 147226,
@@ -355,6 +355,9 @@
     },
     "couchpugtato/linkage-solver": {
       "language": "JavaScript"
+    },
+    "couchpugtato/loclaude": {
+      "language": "Rust"
     },
     "couchpugtato/n-body-problem-sim": {
       "language": "Rust"
