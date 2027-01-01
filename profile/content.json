@@ -9,7 +9,7 @@
   "github_username": "CouchPugtato",
   "stats": [
     {
-      "value": "1,196",
+      "value": "1,198",
       "label": "COMMITS"
     },
     {
@@ -27,9 +27,9 @@
   ],
   "linkedin_url": "https://www.linkedin.com/in/dylanaulson/",
   "languages": {
-    "JavaScript": 4074643,
+    "JavaScript": 4125525,
     "Python": 3446018,
-    "C": 2299485,
+    "C": 2305001,
     "Rust": 695129,
     "Go": 318022,
     "Java": 147226,
@@ -308,9 +308,15 @@
     },
     {
       "month": "2027-01",
-      "repositories": 0,
+      "repositories": 1,
       "partial": true,
-      "items": []
+      "items": [
+        {
+          "name": "CouchPugtato/Project-Porygon",
+          "last_commit": "2027-01-01",
+          "commits": 2
+        }
+      ]
     }
   ],
   "repository_details": {
