@@ -172,18 +172,6 @@
   ],
   "monthly_repositories": [
     {
-      "month": "2026-07",
-      "repositories": 1,
-      "partial": false,
-      "items": [
-        {
-          "name": "CouchPugtato/Project-Porygon",
-          "last_commit": "2026-07-24",
-          "commits": 27
-        }
-      ]
-    },
-    {
       "month": "2026-08",
       "repositories": 1,
       "partial": false,
@@ -304,7 +292,7 @@
     {
       "month": "2026-12",
       "repositories": 2,
-      "partial": true,
+      "partial": false,
       "items": [
         {
           "name": "CouchPugtato/Project-Porygon",
@@ -317,6 +305,12 @@
           "commits": 8
         }
       ]
+    },
+    {
+      "month": "2027-01",
+      "repositories": 0,
+      "partial": true,
+      "items": []
     }
   ],
   "repository_details": {
